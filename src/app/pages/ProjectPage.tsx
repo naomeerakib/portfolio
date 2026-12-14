@@ -38,6 +38,10 @@ import desire1 from '../../imports/desire-01.jpg';
 import desire2 from '../../imports/desire-02.jpg';
 import desire3 from '../../imports/desire-03.jpg';
 import desire4 from '../../imports/desire-04.jpg';
+import emily1 from '../../imports/emily-01.jpg';
+import emily2 from '../../imports/emily-02.jpg';
+import emily3 from '../../imports/emily-03.jpg';
+import emily4 from '../../imports/emily-04.jpg';
 
 // Jingumae Gate images
 import jingumae1 from '../../imports/jingumae-gate-01.jpg';
@@ -199,6 +203,11 @@ const projectData: Record<string, {
   'desire': {
     title: 'désiré',
     images: [desire1, desire2, desire3, desire4],
+    alwaysDark: true
+  },
+  'emily': {
+    title: 'emily',
+    images: [emily1, emily2, emily3, emily4],
     alwaysDark: true
   },
   'jingumae-gate': {

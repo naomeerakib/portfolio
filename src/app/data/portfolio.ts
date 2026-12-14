@@ -132,6 +132,13 @@ export const portfolioProjects: PortfolioProject[] = [
     blurb: 'A photographic essay reading Berlin through facades, rhythm, and interruption.',
   },
   {
+    title: 'emily',
+    slug: 'emily',
+    meta: 'montréal, 2026',
+    category: 'archive',
+    blurb: 'A photographic portrait series.',
+  },
+  {
     title: "i'll see you when i see you",
     slug: 'ill-see-you-when-i-see-you',
     category: 'motion',
